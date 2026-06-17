@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "musicolet-mcp"
+version = "0.1.0"
+description = "Local Musicolet backup metrics extraction, dashboarding, and MCP tools."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Musicolet MCP contributors" }]
+dependencies = [
+  "pycryptodome>=3.20",
+]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.0.0"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+musicolet-mcp = "musicolet_mcp.cli:main"
+musicolet-mcp-server = "musicolet_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Musicolet exports and generated output.
+*.zip
+*.backup
+*.db
+*.sqlite
+decrypted/
+reports/
+outputs/
+data/
+exports/
+*.m3u
+*.m3u8
+musicolet_*_stats.csv
+musicolet_period_play_counts.csv
+summary.json
+dashboard.html
